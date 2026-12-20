@@ -57,14 +57,6 @@ color = Color(0.25, 0.92, 1, 1)
 [node name="AttackTimer" type="Timer" parent="Player"]
 one_shot = true
 
-[node name="DashParticles" type="GPUParticles2D" parent="Player"]
-emitting = false
-amount = 14
-lifetime = 0.28
-one_shot = true
-explosiveness = 1.0
-process_material = null
-
 [node name="Camera2D" type="Camera2D" parent="Player"]
 position = Vector2(0, -42)
 position_smoothing_enabled = true

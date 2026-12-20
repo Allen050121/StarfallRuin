@@ -39,7 +39,6 @@ func _physics_process(delta: float) -> void:
 		dash_left = DASH_TIME
 		velocity = Vector2(facing * DASH_SPEED, 0.0)
 		invulnerable_left = maxf(invulnerable_left, DASH_TIME)
-		$DashParticles.restart()
 
 	if jump_buffer_left > 0.0 and coyote_left > 0.0 and dash_left <= 0.0:
 		velocity.y = JUMP_VELOCITY
