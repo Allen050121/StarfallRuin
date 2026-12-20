@@ -24,6 +24,8 @@ func take_damage(amount: int, knockback: Vector2) -> void:
 	hit_flash = 0.11
 	velocity = knockback
 	if health <= 0:
+		if is_in_group("wisps"):
+			remove_from_group("wisps")
 		queue_free()
 
 func _on_contact_area_body_entered(body: Node2D) -> void:

@@ -1,4 +1,4 @@
-extends Node2D
+extends Parallax2D
 
 var stars: Array[Vector3] = []
 var elapsed := 0.0
