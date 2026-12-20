@@ -198,17 +198,9 @@ shape = SubResource("ExitShape")
 color = Color(0.19, 0.86, 1, 0.7)
 polygon = PackedVector2Array(-18, -55, 18, -55, 18, 55, -18, 55)
 
-[node name="RoomEdgeLeft" type="StaticBody2D" parent="." unique_id=307593896]
-position = Vector2(-12, 320)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="RoomEdgeLeft" unique_id=1571284206]
-rotation = 1.570796
-shape = SubResource("FloorShape")
-
-[node name="RoomEdgeRight" type="StaticBody2D" parent="." unique_id=1564101708]
-position = Vector2(1164, 320)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="RoomEdgeRight" unique_id=2110656625]
+[node name="WorldEdgeRight" type="StaticBody2D" parent="."]
+position = Vector2(1180, 320)
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldEdgeRight"]
 rotation = 1.570796
 shape = SubResource("FloorShape")
 
