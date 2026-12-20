@@ -9,6 +9,7 @@ var hit_flash := 0.0
 
 func _ready() -> void:
 	origin_x = global_position.x
+	add_to_group("wisps")
 
 func _physics_process(delta: float) -> void:
 	velocity.y += 900.0 * delta
