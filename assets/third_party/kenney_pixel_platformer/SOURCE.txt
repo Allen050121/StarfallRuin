@@ -1,0 +1,4 @@
+Kenney Pixel Platformer asset pack
+Source: https://kenney.nl/assets/pixel-platformer
+License: CC0 1.0 Universal. The original pack includes License.txt.
+The pack is included as optional reference material. Prototype nodes currently use simple custom Polygon2D placeholders.
